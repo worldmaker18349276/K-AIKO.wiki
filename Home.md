@@ -1,6 +1,6 @@
 
 ## K-AIKO file format
-`.k-aiko` (or `.kaiko`/`.ka`) is a human-readable file format for K-AIKO.  It is designed as a sub-langauge of python, so it is easier to hack and produces more flexible beatmaps.  One can also designs your own notes just by a little coding.  Even without touching program things, you can already produces amazing beatmaps using default properties.
+`.kaiko` (or `.ka`) is a human-readable file format for K-AIKO.  It is designed as a sub-langauge of python, so it is easier to hack and produces more flexible beatmaps.  One can also designs your own notes just by a little coding.  Even without touching program things, you can already produces amazing beatmaps using default properties.
 K-AIKO file format provides three kinds of mode for different customizabilities: Stardard mode `K-AIKO-std` only contains default properties.  Extended mode `K-AIKO-ext` can use installed custom notes.  Hack mode `K-AIKO-hack` doesn't have any restriction; it is just a python script.  The benfit of the extended mode is it can be edited by beatmap editor, but notice that it is very dangerous to run untrusted programs, and it is as dangerous as the hack mode.
 K-AIKO beatmap is composed of multiple note charts, and each note chart can be represented as an ABC-liked musical notation.  The note chart format is designed for both program and human, so one can use the beatmap editor to compose your notes, or just use a text editor to arrange them.
 
